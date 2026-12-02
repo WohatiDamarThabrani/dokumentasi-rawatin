@@ -4,13 +4,13 @@ outline: deep
 
 # Data Master
 
-Modul **Data Master** pada Dokter berisi 
+Modul **Data Master** pada Dokter berisi 6 halaman yang berisi data referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes. 
 
 ## Halaman Data Master
 
-- [Unit Layanan](/roles/dokter/unit-layanan) — mengelola data brand.
-- [Tenaga Kesehatan](/roles/dokter/tenaga-kesehatan) — mengelola seri profil berdasarkan brand.
-- [Layanan dan Tarif](/roles/dokter/layanan-tarif) — mengelola pemasok aluminium, aksesoris, dan kaca.
-- [Obat](/roles/dokter/obat) — mengelola data customer.
-- [Lokasi Stok](/roles/dokter/lokasi-stok) — mengelola data customer.
-- [Kode ICD](/roles/dokter/kode-icd) — mengelola data customer.
+- [Unit Layanan](/roles/dokter/unit-layanan) — menampilkan data unit layanan.
+- [Tenaga Kesehatan](/roles/dokter/tenaga-kesehatan) — menampilkan data tenaga kesehatan.
+- [Layanan dan Tarif](/roles/dokter/layanan-tarif) — menampilkan data layanan dan tarif.
+- [Obat](/roles/dokter/obat) — menampilkan data obat.
+- [Lokasi Stok](/roles/dokter/lokasi-stok) — menampilkan data lokasi stok.
+- [Kode ICD](/roles/dokter/kode-icd) — menampilkan data penyakit dan prosedur medis.

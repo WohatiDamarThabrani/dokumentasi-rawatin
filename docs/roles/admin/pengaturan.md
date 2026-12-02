@@ -4,7 +4,7 @@ outline: deep
 
 # Pengaturan
 
-Modul **Pengaturan** pada Admin digunakan untuk mengelola identitas faskes, konfigurasi operasional, pengguna, hak akses, serta riwayat aktivitas dalam aplikasi.
+Modul **Pengaturan** pada Admin berisi 6 halaman yang digunakan untuk mengelola identitas faskes, konfigurasi operasional, pengguna, hak akses, serta riwayat aktivitas dalam aplikasi.
 
 ## Halaman Pengaturan
 

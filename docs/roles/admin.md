@@ -1,14 +1,14 @@
 # Admin
 
-Peran Admin: Mengelola faskes, staf, peran staf, dan master data.
+Peran Admin: Mengelola faskes, staf & peran, serta data-data operasional.
 
 ## Modul yang Dimiliki Admin
 
-- [Beranda](/roles/admin/beranda) — memantau operasional dan menindaklanjuti draft yang menunggu persetujuan.
-- [Pendaftaran](/roles/admin/pendaftaran) — meninjau dan menyetujui draft quotation.
-- [Pelayanan](/roles/admin/pelayanan) — mengelola impor project, purchase order, produksi, persediaan, dan pengiriman.
-- [Farmasi](/roles/admin/farmasi) — mengelola brand, supplier, customer, gudang, tipologi unit, katalog material, dan data dasar lainnya.
-- [Keuangan](/roles/admin/keuangan) — melihat ringkasan lintas project dan menguji rekonsiliasi hitungan dengan dokumen client.
-- [Data Master](/roles/admin/data-master) — mengelola informasi perusahaan dan akun pengguna.
-- [Pengaturan](/roles/admin/pengaturan) — memilih dokumen untuk diunduh atau dicetak.
+- [Beranda](/roles/admin/beranda) — 
+- [Pendaftaran](/roles/admin/pendaftaran) — mengelola data pasien, kunjungan, dan antrean.
+- [Pelayanan](/roles/admin/pelayanan) — mengelola data pemeriksaan, resep, dan persetujuan koreksi.
+- [Farmasi](/roles/admin/farmasi) — mengelola data penyerahan dan stok obat.
+- [Keuangan](/roles/admin/keuangan) — mengelola data pembayaran dan tagihan pasien.
+- [Data Master](/roles/admin/data-master) — mengelola data referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes.
+- [Pengaturan](/roles/admin/pengaturan) — mengelola identitas faskes, konfigurasi operasional, pengguna, hak akses, serta riwayat aktivitas dalam aplikasi.
 

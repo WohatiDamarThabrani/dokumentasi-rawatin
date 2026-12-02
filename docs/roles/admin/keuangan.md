@@ -4,10 +4,10 @@ outline: deep
 
 # Keuangan
 
-Modul **Keuangan** pada Admin digunakan untuk mengelola pembayaran dan tagihan pasien. Modul ini mencakup pengelolaan tagihan oleh kasir, pencatatan hasil pembayaran setiap kasir berdasarkan shift, serta pengelolaan piutang pasien.
+Modul **Keuangan** pada Admin berisi 3 halaman yang digunakan untuk mengelola data pembayaran dan tagihan pasien. 
 
 ## Halaman Keuangan
 
-- [Kasir](/roles/admin/kasir) — digunakan untuk mengelola tagihan pasien.
-- [Rekap Shift](/roles/admin/rekap-shift) — berisi catatan pembayaran tagihan dari semua kasir yang bertugas.
-- [Piutang Pasien](/roles/admin/piutang-pasien) — berisi catatan piutang dari pasien.
+- [Kasir](/roles/admin/kasir) — digunakan untuk mengelola data tagihan pasien.
+- [Rekap Shift](/roles/admin/rekap-shift) — digunakan untuk mengelola data transaksi pembayaran dari semua kasir yang bertugas.
+- [Piutang Pasien](/roles/admin/piutang-pasien) — digunakan untuk mengelola data piutang dari pasien.

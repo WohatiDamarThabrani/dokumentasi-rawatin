@@ -4,9 +4,9 @@ outline: deep
 
 # Farmasi
 
-Modul **Farmasi** pada Admin berisi dua halaman untuk mencatat penyerahan dan stok obat.
+Modul **Farmasi** pada Admin berisi dua halaman untuk mengelola data penyerahan dan stok obat.
 
 ## Halaman Farmasi
 
-- [Penyerahan Obat](/roles/admin/penyerahan-obat) — berisi catatan penyerahan obat kepada pasien.
-- [Stok Obat](/roles/admin/stok-obat) — berisi catatan stok obat.
+- [Penyerahan Obat](/roles/admin/penyerahan-obat) — mengelola data penyerahan obat.
+- [Stok Obat](/roles/admin/stok-obat) — mengelola data stok obat.

@@ -4,7 +4,7 @@ outline: deep
 
 # Data Master
 
-Modul **Data Master** pada Admin digunakan untuk mengelola referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes.
+Modul **Data Master** pada Admin berisi 7 halaman yang digunakan untuk mengelola data referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes.
 
 ## Halaman Data Master
 
