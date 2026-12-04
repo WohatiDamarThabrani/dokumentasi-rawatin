@@ -1,10 +1,10 @@
 # Perawat
 
-Peran perawat: Mengelola ruang rawat pasien
+Peran perawat: Memanggil antrean, membantu pemeriksaan.
 
 ## Modul yang Dimiliki Perawat
 
-- [Beranda](/roles/perawat/beranda) — memantau operasional dan menindaklanjuti draft yang menunggu persetujuan.
-- [Pendaftaran](/roles/perawat/pendaftaran) — meninjau dan menyetujui draft quotation.
-- [Pelayanan](/roles/perawat/pelayanan) — mengelola impor project, purchase order, produksi, persediaan, dan pengiriman.
-- [Data Master](/roles/perawat/data-master) — mengelola informasi perusahaan dan akun pengguna.
+- [Beranda](/roles/perawat/beranda) — 
+- [Pendaftaran](/roles/perawat/pendaftaran) — melihat data pasien dan memanggil pasien untuk diperiksa.
+- [Pelayanan](/roles/perawat/pelayanan) — mencatat tanda vital pasien.
+- [Data Master](/roles/perawat/data-master) — berisi data referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes.

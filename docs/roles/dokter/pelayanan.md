@@ -8,5 +8,5 @@ Modul **Pelayanan** pada Dokter berisi 2 halaman yang digunakan untuk mencatat h
 
 ## Halaman Pelayanan
 
-- [Pemeriksaan](/roles/dokter/pemeriksaan) — Mencatat hasil pemeriksaan.
+- [Pemeriksaan](/roles/dokter/pemeriksaan) — mencatat hasil pemeriksaan.
 - [Resep](/roles/dokter/resep) — rekap data resep pasien.

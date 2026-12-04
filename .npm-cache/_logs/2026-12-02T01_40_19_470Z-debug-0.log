@@ -11,3 +11,9 @@
 10 verbose logfile D:\Magang\rawatin\dokumentasi-rawatin\.npm-cache\_logs\2026-12-02T01_40_19_470Z-debug-0.log
 11 silly logfile start cleaning logs, removing 1 files
 12 silly logfile done cleaning log files
+13 verbose cwd D:\Magang\rawatin\dokumentasi-rawatin
+14 verbose os Windows_NT 10.0.26200
+15 verbose node v22.15.0
+16 verbose npm  v10.9.2
+17 verbose exit 1
+18 verbose code 1

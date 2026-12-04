@@ -1,10 +1,10 @@
 # Kasir
 
-Peran kasir: Menerbitkan tagihan, Menerima pembayaran, Mencatat piutang
+Peran kasir: Menerbitkan tagihan, menerima pembayaran, mencatat piutang.
 
 ## Modul yang Dimiliki Kasir
 
-- [Beranda](/roles/kasir/beranda) — memantau operasional dan menindaklanjuti draft yang menunggu persetujuan.
-- [Pendaftaran](/roles/kasir/pendaftaran) — meninjau dan menyetujui draft quotation.
-- [Keuangan](/roles/kasir/keuangan) — melihat ringkasan lintas project dan menguji rekonsiliasi hitungan dengan dokumen client.
-- [Data Master](/roles/kasir/data-master) — mengelola informasi perusahaan dan akun pengguna.
+- [Beranda](/roles/kasir/beranda) — 
+- [Pendaftaran](/roles/kasir/pendaftaran) — melihat data pasien.
+- [Keuangan](/roles/kasir/keuangan) — menerbitkan tagihan, menerima pembayaran, serta rekap data pembayaran.
+- [Data Master](/roles/kasir/data-master) — berisi data referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes.

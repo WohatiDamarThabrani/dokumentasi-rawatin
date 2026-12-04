@@ -4,10 +4,10 @@ outline: deep
 
 # Data Master
 
-Modul **Data Master** pada Perawat berisi 
+Modul **Data Master** pada Perawat berisi 3 halaman yang berisi data referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes.
 
 ## Halaman Data Master
 
-- [Unit Layanan](/roles/perawat/unit-layanan) — mengelola data brand.
-- [Tenaga Kesehatan](/roles/perawat/tenaga-kesehatan) — mengelola warna dan lapisan permukaan profil.
-- [Layanan dan Tarif](/roles/perawat/layanan-tarif) — mengelola pemasok aluminium, aksesoris, dan kaca.
+- [Unit Layanan](/roles/perawat/unit-layanan) — menampilkan data unit layanan.
+- [Tenaga Kesehatan](/roles/perawat/tenaga-kesehatan) — menampilkan data tenaga kesehatan.
+- [Layanan dan Tarif](/roles/perawat/layanan-tarif) — menampilkan data layanan dan tarif.
