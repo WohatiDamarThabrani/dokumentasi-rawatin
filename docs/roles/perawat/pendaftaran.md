@@ -4,9 +4,9 @@ outline: deep
 
 # Pendaftaran
 
-Modul **Pendaftaran** pada Perawat berisi 
+Modul **Pendaftaran** pada Perawat berisi 2 halaman untuk melihat data pasien dan memanggil pasien untuk diperiksa.
 
 ## Halaman Pendaftaran
 
-- [Pasien](/roles/perawat/pasien) — mengelola data brand.
-- [Antrean Poli](/roles/perawat/antrean-poli) — mengelola pemasok aluminium, aksesoris, dan kaca.
+- [Pasien](/roles/perawat/pasien) — melihat data pasien.
+- [Antrean Poli](/roles/perawat/antrean-poli) — memanggil pasien untuk diperiksa.

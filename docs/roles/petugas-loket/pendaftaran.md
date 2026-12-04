@@ -4,11 +4,11 @@ outline: deep
 
 # Pendaftaran
 
-Modul **Pendaftaran** pada Petugas Loket berisi 
+Modul **Pendaftaran** pada Petugas Loket berisi 4 halaman yang digunakan untuk menambahkan data pasien baru dan mendaftarkan kunjungan pasien.
 
 ## Halaman Pendaftaran
 
-- [Pasien](/roles/petugas-loket/pasien) — mengelola data brand.
-- [Impor pasien](/roles/petugas-loket/impor-pasien) — mengelola seri profil berdasarkan brand.
-- [Kunjungan](/roles/petugas-loket/kunjungan) — mengelola warna dan lapisan permukaan profil.
-- [Antrean Poli](/roles/petugas-loket/antrean-poli) — mengelola pemasok aluminium, aksesoris, dan kaca.
+- [Pasien](/roles/petugas-loket/pasien) — menambahkan data pasien baru satu per satu.
+- [Impor pasien](/roles/petugas-loket/impor-pasien) — menambahkan data pasien baru dengan mengunggah berkas Excel atau CSV.
+- [Kunjungan](/roles/petugas-loket/kunjungan) — mendaftarkan kunjungan pasien.
+- [Antrean Poli](/roles/petugas-loket/antrean-poli) — melihat antrean pemeriksaan.

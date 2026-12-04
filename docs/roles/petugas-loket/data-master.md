@@ -4,10 +4,10 @@ outline: deep
 
 # Data Master
 
-Modul **Data Master** pada Petugas Loket berisi 
+Modul **Data Master** pada Petugas Loket memiliki 3 halaman yang berisi data referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes. 
 
 ## Halaman Data Master
 
-- [Unit Layanan](/roles/petugas-loket/unit-layanan) — mengelola data brand.
-- [Tenaga Kesehatan](/roles/petugas-loket/tenaga-kesehatan) — mengelola warna dan lapisan permukaan profil.
-- [Penjamin](/roles/petugas-loket/penjamin) — mengelola pemasok aluminium, aksesoris, dan kaca.
+- [Unit Layanan](/roles/petugas-loket/unit-layanan) — menampilkan data unit layanan.
+- [Tenaga Kesehatan](/roles/petugas-loket/tenaga-kesehatan) — menampilkan data tenaga kesehatan.
+- [Penjamin](/roles/petugas-loket/penjamin) — menampilkan data penjamin.

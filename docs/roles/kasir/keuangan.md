@@ -4,10 +4,11 @@ outline: deep
 
 # Keuangan
 
-Modul **Keuangan** pada Kasie berisi 
+Modul **Keuangan** pada Kasir berisi 3 halaman yang digunakan untuk menerbitkan tagihan, menerima pembayaran, serta rekap data pembayaran.
 
 ## Halaman Keuangan
 
-- [Kasir](/roles/kasir/kasir) — mengelola data brand.
-- [Rekap Shift](/roles/kasir/rekap-shift) — mengelola seri profil berdasarkan brand.
-- [Piutang Pasien](/roles/kasir/piutang-pasien) — mengelola warna dan lapisan permukaan profil.
+- [Kasir](/roles/kasir/kasir) — menerbitkan tagihan dan menerima pembayaran.
+- [Rekap Shift](/roles/kasir/rekap-shift) — rekap data pembayaran.
+- [Piutang Pasien](/roles/kasir/piutang-pasien) — catatan piutang pasien.
+

@@ -4,7 +4,7 @@ outline: deep
 
 # Data Master
 
-Modul **Data Master** pada Dokter berisi 6 halaman yang berisi data referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes. 
+Modul **Data Master** pada Dokter memiliki 6 halaman yang berisi data referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes. 
 
 ## Halaman Data Master
 

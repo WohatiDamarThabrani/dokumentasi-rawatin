@@ -6,4 +6,4 @@ Peran Petugas Loket: Mendaftarkan kunjungan pasien.
 
 - [Beranda](/roles/petugas-loket/beranda) — 
 - [Pendaftaran](/roles/petugas-loket/pendaftaran) — menambahkan data pasien baru serta mendaftarkan kunjungan pasien.
-- [Data Master](/roles/petugas-loket/data-master) — berisi data referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes.
+- [Data Master](/roles/petugas-loket/data-master) — data referensi utama yang mendukung proses operasional pelayanan dan administrasi faskes.
