@@ -14,4 +14,4 @@ Modul **Data Master** pada Admin berisi 7 halaman yang digunakan untuk mengelola
 - [Layanan dan Tarif](/roles/admin/layanan-tarif) — mengelola data layanan dan tarif.
 - [Obat](/roles/admin/obat) — mengelola data obat.
 - [Lokasi Stok](/roles/admin/lokasi-stok) — mengelola data lokasi stok.
-- [Kode ICD](/roles/admin/kode-icd) — mengelola data penyakit.
+- [Kode ICD](/roles/admin/kode-icd) — melihat data penyakit dan data prosedur medis.
