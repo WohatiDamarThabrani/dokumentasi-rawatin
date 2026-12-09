@@ -4,7 +4,7 @@ outline: deep
 
 # Staf
 
-Halaman Staf digunakan untuk mengelola staf.
+Halaman **Staf** pada Admin digunakan untuk mengelola staf.
 
 
 ## Cara Menambahkan Staf Ke Dalam Sistem
