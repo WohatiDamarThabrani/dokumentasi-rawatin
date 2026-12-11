@@ -4,7 +4,7 @@ outline: deep
 
 # Penomoran
 
-Halaman Penomoran digunakan untuk mengelola penomoran berbagai macam berkas.
+Halaman **Penomoran** pada Admin digunakan untuk mengelola penomoran berbagai macam berkas.
 
 
 ## Cara Mengedit Format Penomoran Berkas

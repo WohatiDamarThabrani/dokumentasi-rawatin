@@ -4,7 +4,7 @@ outline: deep
 
 # Pengaturan
 
-Modul **Pengaturan** pada Admin berisi 6 halaman yang digunakan untuk mengelola identitas faskes, konfigurasi operasional, pengguna, hak akses, serta riwayat aktivitas dalam aplikasi.
+Modul **Pengaturan** pada Admin berisi 5 halaman yang digunakan untuk mengelola identitas faskes, konfigurasi operasional, pengguna, hak akses, serta riwayat aktivitas dalam aplikasi.
 
 ## Halaman Pengaturan
 
@@ -13,4 +13,3 @@ Modul **Pengaturan** pada Admin berisi 6 halaman yang digunakan untuk mengelola 
 - [Staf](/roles/admin/staf) — mengelola staf.
 - [Peran dan Izin](/roles/admin/peran-izin) — mengelola peran beserta izin yang diberikan di dalam aplikasi.
 - [Jejak Audit](/roles/admin/jejak-audit) — berisi catatan aksi yang dilakukan di dalam aplikasi.
-- [Integrasi](/roles/admin/integrasi) — 
