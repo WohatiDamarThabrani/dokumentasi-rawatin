@@ -7,13 +7,7 @@
 6 silly config load:file:C:\Users\HP\AppData\Roaming\npm\etc\npmrc
 7 verbose title npm run docs:dev
 8 verbose argv "run" "docs:dev"
-9 verbose logfile logs-max:10 dir:D:\Magang\rawatin\dokumentasi-rawatin\.npm-cache\_logs\2026-12-07T15_53_06_667Z-
-10 verbose logfile D:\Magang\rawatin\dokumentasi-rawatin\.npm-cache\_logs\2026-12-07T15_53_06_667Z-debug-0.log
+9 verbose logfile logs-max:10 dir:D:\Magang\rawatin\dokumentasi-rawatin\.npm-cache\_logs\2026-12-11T09_24_31_227Z-
+10 verbose logfile D:\Magang\rawatin\dokumentasi-rawatin\.npm-cache\_logs\2026-12-11T09_24_31_227Z-debug-0.log
 11 silly logfile start cleaning logs, removing 1 files
 12 silly logfile done cleaning log files
-13 verbose cwd D:\Magang\rawatin\dokumentasi-rawatin
-14 verbose os Windows_NT 10.0.26300
-15 verbose node v22.15.0
-16 verbose npm  v10.9.2
-17 verbose exit 1
-18 verbose code 1
