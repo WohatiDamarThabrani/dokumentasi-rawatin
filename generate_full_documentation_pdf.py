@@ -19,7 +19,7 @@ from reportlab.platypus.tableofcontents import TableOfContents
 
 ROOT = Path(__file__).resolve().parent
 DOCS_DIR = ROOT / 'docs'
-OUTPUT_PATH = ROOT / 'dokumentasi-sekolahin-mobile.pdf'
+OUTPUT_PATH = ROOT / 'dokumentasi-rawatin.pdf'
 FONT_DIR = DOCS_DIR / 'public' / 'fonts'
 FONT_NAME = 'Inter'
 FONT_NAME_BOLD = 'Inter-Bold'
@@ -84,7 +84,7 @@ def clean_text(text: str) -> str:
 
 
 def make_logo(width=72, height=72):
-    logo_path = DOCS_DIR / 'public' / 'logo.jpeg'
+    logo_path = DOCS_DIR / 'public' / 'logo.png'
     if logo_path.exists():
         from reportlab.platypus import Image
         logo = Image(str(logo_path), width=width, height=height)
@@ -93,7 +93,7 @@ def make_logo(width=72, height=72):
 
     d = Drawing(width, height)
     d.add(Rect(0, 0, width, height, fillColor=HexColor('#123B66'), strokeWidth=0, strokeColor=HexColor('#123B66')))
-    d.add(String(width / 2, height / 2 + 6, 'S', textAnchor='middle', fontName=FONT_NAME_BOLD, fontSize=28, fillColor=colors.white))
+    d.add(String(width / 2, height / 2 + 6, 'R', textAnchor='middle', fontName=FONT_NAME_BOLD, fontSize=28, fillColor=colors.white))
     return d
 
 
@@ -336,6 +336,7 @@ def build_documentation_structure():
         str(path.relative_to(DOCS_DIR))
         for path in (DOCS_DIR / 'roles').rglob('*.md')
         if path.resolve() not in included_files
+        and strip_front_matter(path.read_text(encoding='utf-8')).strip()
     )
     if ungrouped_files:
         raise ValueError(f'Halaman role belum dimasukkan ke modul: {", ".join(ungrouped_files)}')
@@ -619,7 +620,7 @@ def build_cover_story(roles):
     story = [
         Spacer(1, 36 * mm),
         logo,
-        Paragraph('SEKOLAHIN MOBILE', company_style),
+        Paragraph('RAWATIN', company_style),
         Paragraph('Panduan Pengguna', title_style),
         Paragraph('Dokumentasi fitur dan langkah penggunaan aplikasi.', subtitle_style),
         Spacer(1, 3 * mm),
@@ -679,9 +680,9 @@ def build_title_page_story(roles):
     return [
         Spacer(1, 32 * mm),
         Paragraph('PANDUAN PENGGUNA', preface_style),
-        Paragraph('SEKOLAHIN MOBILE', title_style),
+        Paragraph('RAWATIN', title_style),
         Paragraph('Dokumentasi sistem dan panduan operasional', subtitle_style),
-        Paragraph('Panduan pengguna aplikasi Sekolahin Mobile', meta_style),
+        Paragraph('Panduan pengguna aplikasi Rawatin', meta_style),
         Paragraph('Disusun untuk seluruh role pengguna', meta_style),
         Spacer(1, 20 * mm),
         Paragraph(escape(role_names), meta_style),
