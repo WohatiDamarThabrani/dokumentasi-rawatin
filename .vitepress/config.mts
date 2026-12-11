@@ -5,7 +5,7 @@ export default defineConfig({
   title: 'Rawatin',
   description: 'Panduan pengguna aplikasi',
   themeConfig: {
-    logo: '/logo.jpeg',
+    logo: '/logo.png',
     footer: {
       message: 'Panduan pengguna Rawatin',
       copyright: 'Copyright © 2026 Rawatin'
